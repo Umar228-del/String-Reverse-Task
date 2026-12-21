@@ -9,11 +9,9 @@ public class Main {
 
         while (left < right) {
 
-            if(!Character.isLetter(chars[left])) {
+            if (!Character.isLetter(chars[left])) {
                 left++;
-            }
-
-            else if(!Character.isLetter(chars[right])) {
+            } else if (!Character.isLetter(chars[right])) {
                 right--;
 
             } else {
